@@ -1,0 +1,17 @@
+# Model ve agir dosyalar
+*.pt
+*.onnx
+
+# Video dosyalari
+*.mp4
+*.avi
+*.mov
+
+# Cache / output
+__pycache__/
+runs/
+outputs/
+
+# Ortam
+.env
+.venv/
